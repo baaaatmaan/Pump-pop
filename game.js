@@ -12,7 +12,7 @@ function draw() {
           pop.hidden = !finished;
             pump.disabled = finished;
               // A full balloon is three times its starting size.
-                balloon.computedStyleMap.transform = "scale(" + (1 + (2 * pumps) / limit) + ")";
+                balloon.style.transform = "scale(" + (1 + (2 * pumps) / limit) + ")";
                   message.textContent = pumps === 1 ? "1 pump" : pumps + " pumps";
                     if (finished) message.textContent += " — you popped it!";
 }
