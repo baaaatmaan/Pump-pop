@@ -1,7 +1,7 @@
 # Pump-pop
 Play
 
-Pump up balloon until it pops. Click the Pump button or give it focus and hit Space. The balloon will pop on the tenth pump; start over resets the balloon.
+Pump the balloon up until it pops. Click the Pump button or give it focus and hit Space. The balloon will pop on the tenth pump; start over resets the balloon.
 
 How it works
 First open index.html and take a look at the HTML. The CSS is in style.css.
